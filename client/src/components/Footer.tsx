@@ -13,10 +13,10 @@ const Footer = () => {
             </a>
             <p className="text-muted-foreground mt-2">Programmer & Data Analyst</p>
           </div>
-          
+
           <div className="flex flex-wrap gap-x-8 gap-y-4 justify-center mb-6 md:mb-0">
-            <a 
-              href="#home" 
+            <a
+              href="#home"
               className="hover:text-primary transition-colors"
               onClick={(e) => {
                 e.preventDefault();
@@ -25,8 +25,8 @@ const Footer = () => {
             >
               Home
             </a>
-            <a 
-              href="#about" 
+            <a
+              href="#about"
               className="hover:text-primary transition-colors"
               onClick={(e) => {
                 e.preventDefault();
@@ -35,8 +35,8 @@ const Footer = () => {
             >
               About
             </a>
-            <a 
-              href="#skills" 
+            <a
+              href="#skills"
               className="hover:text-primary transition-colors"
               onClick={(e) => {
                 e.preventDefault();
@@ -45,8 +45,8 @@ const Footer = () => {
             >
               Skills
             </a>
-            <a 
-              href="#projects" 
+            <a
+              href="#projects"
               className="hover:text-primary transition-colors"
               onClick={(e) => {
                 e.preventDefault();
@@ -55,8 +55,8 @@ const Footer = () => {
             >
               Projects
             </a>
-            <a 
-              href="#experience" 
+            <a
+              href="#experience"
               className="hover:text-primary transition-colors"
               onClick={(e) => {
                 e.preventDefault();
@@ -65,8 +65,8 @@ const Footer = () => {
             >
               Experience
             </a>
-            <a 
-              href="#contact" 
+            <a
+              href="#contact"
               className="hover:text-primary transition-colors"
               onClick={(e) => {
                 e.preventDefault();
@@ -76,47 +76,31 @@ const Footer = () => {
               Contact
             </a>
           </div>
-          
+
           <div className="flex gap-4">
-            <a 
-              href="https://github.com" 
-              target="_blank" 
+            <a
+              href="https://github.com/Antagonist01"
+              target="_blank"
               rel="noopener noreferrer"
               className="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
               aria-label="GitHub"
             >
               <Github size={24} />
             </a>
-            <a 
-              href="https://linkedin.com" 
-              target="_blank" 
+            <a
+              href="https://www.linkedin.com/in/shivamdwivedi0"
+              target="_blank"
               rel="noopener noreferrer"
               className="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
               aria-label="LinkedIn"
             >
               <Linkedin size={24} />
             </a>
-            <a 
-              href="https://twitter.com" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
-              aria-label="Twitter"
-            >
-              <Twitter size={24} />
-            </a>
-            <a 
-              href="https://instagram.com" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
-              aria-label="Instagram"
-            >
-              <Instagram size={24} />
-            </a>
+
+
           </div>
         </div>
-        
+
         <div className="border-t border-gray-200 dark:border-gray-800 mt-8 pt-8 text-center">
           <p className="text-muted-foreground">© {year} Shivam Dwivedi. All rights reserved.</p>
           <p className="text-muted-foreground mt-2">

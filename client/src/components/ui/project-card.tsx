@@ -8,7 +8,7 @@ interface ProjectCardProps {
   image: string;
   tags: string[];
   liveUrl: string;
-  codeUrl: string;
+  codeUrl?: string | null;
   gradient: "primary" | "secondary" | "accent";
   delay?: number;
 }
@@ -63,9 +63,9 @@ export const ProjectCard = ({
     >
       <Card className="glass rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 group">
         <div className="h-48 overflow-hidden">
-          <img 
-            src={image} 
-            alt={title} 
+          <img
+            src={image}
+            alt={title}
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
           />
         </div>
@@ -76,8 +76,8 @@ export const ProjectCard = ({
           </p>
           <div className="flex flex-wrap gap-2 mb-4">
             {tags.map((tag, index) => (
-              <span 
-                key={tag} 
+              <span
+                key={tag}
                 className={`px-2 py-1 ${getTagColorClass(index)} text-xs rounded-full`}
               >
                 {tag}
@@ -85,24 +85,24 @@ export const ProjectCard = ({
             ))}
           </div>
           <div className="flex gap-4">
-            <a 
-              href={liveUrl} 
-              target="_blank" 
-              rel="noopener noreferrer" 
+            <a
+              href={liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-primary hover:text-secondary transition-colors flex items-center gap-1"
             >
               <ExternalLink size={18} />
               Live Demo
             </a>
-            <a 
-              href={codeUrl} 
-              target="_blank" 
-              rel="noopener noreferrer" 
+            {codeUrl && <a
+              href={codeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-1"
             >
               <Code size={18} />
               Source Code
-            </a>
+            </a>}
           </div>
         </div>
       </Card>

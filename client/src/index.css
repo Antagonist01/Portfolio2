@@ -55,14 +55,14 @@
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
     --radius: 0.5rem;
-    
+
     /* Chart colors - for data visualization */
     --chart-1: 213 83% 59%;
     --chart-2: 271 76% 53%;
     --chart-3: 340 82% 59%;
     --chart-4: 196 100% 46%;
     --chart-5: 78 100% 36%;
-    
+
     /* Sidebar colors */
     --sidebar-background: 0 0% 100%;
     --sidebar-foreground: 222 47% 11%;
@@ -72,11 +72,11 @@
     --sidebar-accent-foreground: 210 40% 98%;
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 220 13% 91%;
-    
+
     /* Font family */
     --font-manrope: 'Manrope', sans-serif;
   }
-  
+
   .dark {
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;
@@ -97,14 +97,14 @@
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
     --ring: 212.7 26.8% 83.9%;
-    
+
     /* Chart colors - for data visualization */
     --chart-1: 213 83% 59%;
     --chart-2: 271 76% 53%;
     --chart-3: 340 82% 59%;
     --chart-4: 196 100% 46%;
     --chart-5: 78 100% 36%;
-    
+
     /* Sidebar colors */
     --sidebar-background: 224 71% 4%;
     --sidebar-foreground: 213 31% 91%;
@@ -121,12 +121,12 @@
   * {
     @apply border-border;
   }
-  
+
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
-  
+
   html {
     scroll-behavior: smooth;
   }
@@ -154,35 +154,35 @@
   .text-gradient-primary {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
   }
-  
+
   .text-gradient-secondary {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-secondary to-pink-400;
   }
-  
+
   .bg-gradient-primary {
     @apply bg-gradient-to-r from-primary to-secondary;
   }
-  
+
   .bg-gradient-secondary {
     @apply bg-gradient-to-r from-secondary to-pink-400;
   }
-  
+
   .bg-gradient-accent {
     @apply bg-gradient-to-r from-accent to-primary;
   }
-  
+
   .glass {
     @apply bg-white/10 dark:bg-gray-900/20 backdrop-blur-md border border-white/10 dark:border-gray-800/30;
   }
-  
+
   .section-padding {
     @apply py-16 md:py-24 lg:py-32;
   }
-  
+
   .animate-float {
     animation: float 3s ease-in-out infinite;
   }
-  
+
   .animate-fadeIn {
     animation: fadeIn 1s ease-out forwards;
   }
@@ -219,3 +219,7 @@
 * {
   transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
+
+.archive-note{position:relative;z-index:20;margin-top:80px;padding:12px 20px;background:#edeaff;color:#292253;text-align:center;font:14px/1.6 system-ui}.archive-note a{text-decoration:underline;margin-left:12px}section[id]{scroll-margin-top:90px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--primary:258 54% 40%;--secondary:322 56% 39%}.dark{--primary:265 85% 75%;--secondary:320 75% 76%}.text-gradient-secondary{background-image:linear-gradient(to right,#85499d,#ad2d65)}.dark .text-gradient-secondary{background-image:linear-gradient(to right,#d3a5e8,#f1a2c2)}#home{overflow:hidden}#about .grid>*{min-width:0}#contact .flex.items-start>div:last-child{min-width:0}

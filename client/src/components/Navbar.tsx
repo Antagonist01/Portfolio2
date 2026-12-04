@@ -24,7 +24,7 @@ const Navbar = () => {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
-      
+
       // Determine active section
       const sections = ["home", "about", "skills", "projects", "experience", "contact"];
       for (const section of sections) {
@@ -74,7 +74,7 @@ const Navbar = () => {
         <a href="#home" className="text-2xl font-bold text-gradient-primary">
           Shivam
         </a>
-        
+
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center space-x-8">
           {navItems.map((item) => (
@@ -96,29 +96,29 @@ const Navbar = () => {
             </a>
           ))}
         </div>
-        
+
         {/* Right Side Controls */}
         <div className="flex items-center space-x-4">
           {/* GitHub Icon */}
-          <a 
-            href="https://github.com" 
-            target="_blank" 
+          <a
+            href="https://github.com/Antagonist01" aria-label="GitHub"
+            target="_blank"
             rel="noopener noreferrer"
             className="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
           >
             <Github size={24} />
           </a>
-          
+
           {/* LinkedIn Icon */}
-          <a 
-            href="https://linkedin.com" 
-            target="_blank" 
+          <a
+            href="https://www.linkedin.com/in/shivamdwivedi0" aria-label="LinkedIn"
+            target="_blank"
             rel="noopener noreferrer"
             className="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
           >
             <Linkedin size={24} />
           </a>
-          
+
           {/* Theme Toggle */}
           <Button
             variant="ghost"
@@ -133,9 +133,9 @@ const Navbar = () => {
               <Moon className="h-4 w-4" />
             )}
           </Button>
-          
+
           {/* Contact Button (Desktop) */}
-          <a 
+          <a
             href="#contact"
             onClick={(e) => {
               e.preventDefault();
@@ -147,9 +147,9 @@ const Navbar = () => {
               Get in Touch
             </Button>
           </a>
-          
+
           {/* Mobile Menu Button */}
-          <button 
+          <button
             onClick={toggleMobileMenu}
             className="md:hidden text-gray-600 dark:text-gray-300 focus:outline-none"
             aria-label="Toggle mobile menu"
@@ -158,7 +158,7 @@ const Navbar = () => {
           </button>
         </div>
       </nav>
-      
+
       {/* Mobile Navigation Menu */}
       <div className={`md:hidden px-6 py-4 glass ${isMobileMenuOpen ? "block" : "hidden"}`}>
         <div className="flex flex-col space-y-4">
@@ -177,7 +177,7 @@ const Navbar = () => {
               {item.name}
             </a>
           ))}
-          <a 
+          <a
             href="#contact"
             onClick={(e) => {
               e.preventDefault();

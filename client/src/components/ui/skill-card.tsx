@@ -6,7 +6,7 @@ import { Check } from "lucide-react";
 
 interface Skill {
   name: string;
-  percentage: number;
+  percentage?: number;
 }
 
 interface SkillCardProps {
@@ -30,17 +30,17 @@ export const SkillCard = ({
 }: SkillCardProps) => {
   // Create a ref for the skill card element
   const ref = useRef(null);
-  
+
   // Use framer-motion's useInView hook to detect when the card is in viewport
-  const isInView = useInView(ref, { 
+  const isInView = useInView(ref, {
     once: false, // Set to false to trigger every time it enters viewport
     margin: "-10% 0px -10% 0px" // Margin around the element for triggering
   });
-  
+
   // State to track if animation should play
   const [shouldAnimate, setShouldAnimate] = useState(false);
   const [key, setKey] = useState(0); // Key to force re-render of children
-  
+
   // Effect to reset animation when card comes into/out of view
   useEffect(() => {
     if (isInView) {
@@ -63,22 +63,15 @@ export const SkillCard = ({
           {icon}
         </div>
         <h3 className="text-xl font-bold mb-4">{title}</h3>
-        
+
         {skills && (
           <div className="space-y-4">
             {skills.map((skill, index) => (
-              <ProgressWithText
-                key={`${skill.name}-${key}`} // Use compound key with the state key
-                name={skill.name}
-                percentage={shouldAnimate ? skill.percentage : 0} // Reset to 0 when not in view
-                color={`bg-gradient-to-r ${gradientFrom} ${gradientTo}`}
-                delay={0.1 * index}
-                animate={shouldAnimate} // Pass animation state
-              />
+              <p key={skill.name} className="py-2 border-b border-border">{skill.name}</p>
             ))}
           </div>
         )}
-        
+
         {certifications && (
           <ul className="space-y-3">
             {certifications.map((certification) => (

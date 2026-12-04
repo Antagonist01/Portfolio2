@@ -1,3 +1,4 @@
+import { MotionConfig } from "framer-motion";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/sections/Hero";
 import About from "@/components/sections/About";
@@ -9,8 +10,8 @@ import Footer from "@/components/Footer";
 
 function App() {
   return (
-    <div className="min-h-screen font-manrope text-foreground bg-background">
-      <Navbar />
+    <MotionConfig reducedMotion="user"><div className="min-h-screen font-manrope text-foreground bg-background">
+      <Navbar /><aside className="archive-note">Portfolio 02 · Earlier design <a href="https://antagonist01.github.io/shivam-dwivedi-portfolio/">View my current portfolio ↗</a></aside>
       <Hero />
       <About />
       <Skills />
@@ -18,7 +19,7 @@ function App() {
       <Experience />
       <Contact />
       <Footer />
-    </div>
+    </div></MotionConfig>
   );
 }
 

@@ -30,6 +30,7 @@ const ParticleBackground = ({
   const requestRef = useRef<number | null>(null);
 
   useEffect(() => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const canvas = canvasRef.current;
     if (!canvas) return;
 
@@ -47,7 +48,7 @@ const ParticleBackground = ({
     const initParticles = () => {
       particlesRef.current = [];
       const count = Math.min(particleCount, Math.floor((canvas.width * canvas.height) / 10000));
-      
+
       for (let i = 0; i < count; i++) {
         particlesRef.current.push({
           x: Math.random() * canvas.width,
@@ -68,11 +69,11 @@ const ParticleBackground = ({
           const dx = particle.x - mouseRef.current.x;
           const dy = particle.y - mouseRef.current.y;
           const distance = Math.sqrt(dx * dx + dy * dy);
-          
+
           if (distance < mouseRef.current.radius) {
             const angle = Math.atan2(dy, dx);
             const force = (mouseRef.current.radius - distance) / mouseRef.current.radius;
-            
+
             particle.x += Math.cos(angle) * force * 2;
             particle.y += Math.sin(angle) * force * 2;
           }
@@ -81,7 +82,7 @@ const ParticleBackground = ({
         // Move particles
         particle.x += particle.speedX;
         particle.y += particle.speedY;
-        
+
         // Bounce off edges
         if (particle.x > canvas.width || particle.x < 0) {
           particle.speedX = -particle.speedX;
@@ -95,16 +96,16 @@ const ParticleBackground = ({
     // Connect particles with lines
     const connectParticlesFn = () => {
       if (!connectParticles) return;
-      
+
       for (let i = 0; i < particlesRef.current.length; i++) {
         for (let j = i + 1; j < particlesRef.current.length; j++) {
           const particle1 = particlesRef.current[i];
           const particle2 = particlesRef.current[j];
-          
+
           const dx = particle1.x - particle2.x;
           const dy = particle1.y - particle2.y;
           const distance = Math.sqrt(dx * dx + dy * dy);
-          
+
           if (distance < maxDistance) {
             const opacity = 1 - (distance / maxDistance);
             ctx.strokeStyle = `rgba(100, 100, 200, ${opacity * 0.2})`;
@@ -131,11 +132,11 @@ const ParticleBackground = ({
     // Animation loop
     const animate = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      
+
       updateParticles();
       connectParticlesFn();
       drawParticles();
-      
+
       requestRef.current = requestAnimationFrame(animate);
     };
 
