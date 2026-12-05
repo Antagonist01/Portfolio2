@@ -32,19 +32,6 @@ const projectsData = [
     "gradient": "secondary"
   },
   {
-    "title": "CO₂e Entry Interface",
-    "description": "A web-interface prototype for Scope 1, 2 and 3 emissions inputs. An earlier HTML and CSS exploration of data-entry forms, not an account-backed emissions reporting service.",
-    "image": "previews/co2-interface.webp",
-    "tags": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "liveUrl": "https://antagonist01.github.io/Prototype-CO2e-Tracker/scope1.html",
-    "codeUrl": "https://github.com/Antagonist01/Prototype-CO2e-Tracker",
-    "gradient": "accent"
-  },
-  {
     "title": "Drum Kit",
     "description": "A small JavaScript experiment with playable drum sounds. A browser interaction exercise using illustrated keys and audio playback.",
     "image": "previews/drum-kit.webp",
