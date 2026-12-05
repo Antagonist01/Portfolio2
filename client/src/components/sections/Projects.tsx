@@ -19,8 +19,8 @@ const projectsData = [
   },
   {
     "title": "Digital Drift",
-    "description": "A publishing app with Google and email sign-in, persistent sessions and author-owned posts. An Express application with PostgreSQL-backed identity and ownership checks.",
-    "image": "previews/drift.webp",
+    "description": "A publishing app with Google and email sign-in, persistent sessions and author-owned posts. An Express application with PostgreSQL-backed identity and ownership checks. The preview shows the redesigned sign-in page.",
+    "image": "previews/drift-sign-in.webp",
     "tags": [
       "Node.js",
       "Express",
